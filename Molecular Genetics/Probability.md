@@ -45,6 +45,8 @@ Category here can mean a genotype.
    Degrees of freedom = n - 1; n - \# of categories (genotypes)
 5. If p-value $< 0.05$, we reject $\text{H}_0$ - significant difference, **cannot be sure** that the hypothesis is likely.
 
+> The greater $\chi^2$, the more the deviation, and the smaller the p-value.
+
 ## In genetics
 
 If 2 alleles are independent of each other and you need to calculate the probability/proportion of a multihybrid cross, **do not draw large Punnett squares**!

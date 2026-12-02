@@ -10,6 +10,9 @@ chromatin - generic term for packaged dna
 chromatid - 
 
 
+==acetylation -> opening -> transcription==
+==methylation -> *some* condense -> no transcription==
+
 ## Nucleosome
 
 nucleosomoe core is an octamer of sets of 2 of each of histones H2A, H2B, H3, H4
@@ -102,7 +105,7 @@ euchromatin - region that gets decondensed in interphase; less histones.
 heterochromatin - region that doesn't decondense in interphase; more histones; e.g. deactivated X chromosome in females.
 	constitutive - condensed in all cells
 	facultative - condensed only in some cells
-
+==Q: centromeres are heterochromatin?==
 
 banding patterns on chromosomes in metaphase are highly reproducible.
 
